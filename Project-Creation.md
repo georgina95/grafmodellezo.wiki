@@ -9,11 +9,9 @@
 1.	cds init <project_name>
 2.	open the project’s own workspace
 3.	Add to package.json>>cds
-> "hana": {
-
->            "deploy-format": "hdbtable"
-
->         }
+ `"hana": {`
+            `"deploy-format": "hdbtable"`
+         `}`
 4.	Create db/schema.cds
 5.	npm install
 6.	npm install hana-cli
