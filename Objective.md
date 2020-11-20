@@ -1,0 +1,1 @@
+This application will extract data from twitter via their open API, then build graphs based on interesting insights.
