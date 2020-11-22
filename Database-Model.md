@@ -35,33 +35,20 @@ Links:
 
 ## Hashtags
 Attributes:
-* id (key)
-* created_at
-* text
-* truncated
-* place_id
-* user_id
+* text (key)
+* tweet_id (key)
 
 Links:
-* place
-* user
-* hashtags
-* mentions
+* tweets
 
 ## Mentions
 Attributes:
-* id (key)
-* created_at
-* text
-* truncated
-* place_id
-* user_id
+* mentioned_user_id (key)
+* tweet_id (key)
 
 Links:
-* place
-* user
-* hashtags
-* mentions
+* tweet
+* mentioned
 
 ## Places
 Attributes:
