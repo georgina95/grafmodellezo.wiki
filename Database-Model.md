@@ -73,7 +73,4 @@ Attributes:
 * place_type
 
 Links:
-* place
-* user
-* hashtags
-* mentions
+* tweets
