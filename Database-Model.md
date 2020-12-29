@@ -9,7 +9,7 @@ Attributes:
 * id (key)
 * created_at
 * text
-* truncated
+* sensitive
 * place_id
 * user_id
 
